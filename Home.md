@@ -1,1 +1,1 @@
-Welcome to the cryptico wiki!
+sup it's kekistanz
